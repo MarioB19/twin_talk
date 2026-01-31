@@ -98,18 +98,18 @@ export default function WhatYouGetSection() {
         </div>
 
         {/* --- 4. Precio y CTA 1 --- */}
-        <div className="flex flex-col items-center mb-16">
-          <h3 className="text-2xl md:text-3xl font-black text-[#65a30d] uppercase tracking-tighter mb-6">
-            SINIRLI SÜRELİ ERİŞİM: 44$
-          </h3>
-          
-          <Link
-            href="#signup"
-            className="inline-block bg-black hover:bg-neutral-800 text-white text-xs font-bold uppercase tracking-widest py-4 px-12 rounded-sm transition-transform hover:-translate-y-1 shadow-lg border border-[#f0ab00]"
-          >
-            ⚡ ANINDA ERİŞİM SAĞLA
-          </Link>
-        </div>
+      <div className="flex flex-col items-center mb-16">
+  <h3 className="text-2xl md:text-3xl font-black text-[#65a30d] uppercase tracking-tighter mb-6">
+    SINIRLI SÜRELİ ERİŞİM: 44$
+  </h3>
+  
+  <Link
+    href="/check"
+    className="inline-block bg-black hover:bg-neutral-800 text-white text-xs font-bold uppercase tracking-widest py-4 px-12 rounded-sm transition-transform hover:-translate-y-1 shadow-lg border border-[#f0ab00]"
+  >
+    ⚡ ANINDA ERİŞİM SAĞLA
+  </Link>
+</div>
 
         {/* --- 5. Texto de Cierre y CTA 2 --- */}
         <div className="text-center max-w-lg mx-auto">
@@ -132,11 +132,11 @@ export default function WhatYouGetSection() {
           </p>
 
           <Link
-            href="#signup"
-            className="inline-block bg-[#d9f99d] hover:bg-[#bef264] text-black text-xs font-black uppercase tracking-widest py-4 px-12 rounded-sm transition-transform hover:-translate-y-1 shadow-md"
-          >
-            👉 ANINDA ERİŞİM SAĞLA
-          </Link>
+  href="/check"
+  className="inline-block bg-[#d9f99d] hover:bg-[#bef264] text-black text-xs font-black uppercase tracking-widest py-4 px-12 rounded-sm transition-transform hover:-translate-y-1 shadow-md"
+>
+  👉 ANINDA ERİŞİM SAĞLA
+</Link>
         </div>
 
       </div>

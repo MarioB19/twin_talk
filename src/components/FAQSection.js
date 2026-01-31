@@ -45,14 +45,14 @@ export default function FAQSection() {
         </div>
 
         {/* --- BOTÓN FINAL CON EMOJI --- */}
-        <div className="mt-8">
-          <Link
-            href="#signup"
-            className="inline-block bg-black hover:bg-neutral-800 text-white text-[10px] md:text-xs font-black uppercase tracking-widest py-4 px-10 rounded-sm transition-transform hover:-translate-y-1 shadow-lg"
-          >
-            👉 EVET - TAM OLARAK İHTİYACIM OLAN ŞEY
-          </Link>
-        </div>
+       <div className="mt-8">
+  <Link
+    href="/check"
+    className="inline-block bg-black hover:bg-neutral-800 text-white text-[10px] md:text-xs font-black uppercase tracking-widest py-4 px-10 rounded-sm transition-transform hover:-translate-y-1 shadow-lg"
+  >
+    👉 EVET - TAM OLARAK İHTİYACIM OLAN ŞEY
+  </Link>
+</div>
 
       </div>
     </section>

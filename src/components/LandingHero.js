@@ -1,5 +1,6 @@
 // components/LandingHero.jsx
 import Image from "next/image";
+import Link from "next/link";
 
 export default function LandingHero() {
   return (
@@ -40,9 +41,12 @@ export default function LandingHero() {
       </p>
 
       {/* --- Botón CTA (Eylem Çağrısı) --- */}
-      <button className="bg-[#d9f99d] hover:bg-[#bef264] text-black text-sm md:text-base font-black py-4 md:py-5 px-10 md:px-12 uppercase tracking-widest rounded-sm transition-colors mb-10 md:mb-12 shadow-[0_2px_10px_rgba(0,0,0,0.05)]">
-        Evet - Bana Nasıl Yapıldığını Göster
-      </button>
+    <Link
+  href="/check"
+  className="inline-block bg-[#d9f99d] hover:bg-[#bef264] text-black text-sm md:text-base font-black py-4 md:py-5 px-10 md:px-12 uppercase tracking-widest rounded-sm transition-colors mb-10 md:mb-12 shadow-[0_2px_10px_rgba(0,0,0,0.05)]"
+>
+  Evet - Bana Nasıl Yapıldığını Göster
+</Link>
 
       {/* --- Footer Note (Alt Not) --- */}
       <p className="text-xs md:text-sm text-neutral-500 max-w-3xl leading-relaxed text-center px-4">

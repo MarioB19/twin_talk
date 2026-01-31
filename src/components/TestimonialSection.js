@@ -29,14 +29,14 @@ export default function TestimonialsSection() {
 
         {/* --- 3. BOTÓN VERDE LIMA --- */}
         {/* EN: SAY NO MORE, I'M IN! */}
-        <div>
-          <Link
-            href="#signup"
-            className="inline-block bg-[#d9f99d] hover:bg-[#bef264] text-black text-xs md:text-sm font-black uppercase tracking-widest py-4 px-12 rounded-sm transition-transform hover:-translate-y-1 shadow-md"
-          >
-            DAHA FAZLA SÖZE GEREK YOK, BEN VARIM!
-          </Link>
-        </div>
+       <div>
+  <Link
+    href="/check"
+    className="inline-block bg-[#d9f99d] hover:bg-[#bef264] text-black text-xs md:text-sm font-black uppercase tracking-widest py-4 px-12 rounded-sm transition-transform hover:-translate-y-1 shadow-md"
+  >
+    DAHA FAZLA SÖZE GEREK YOK, BEN VARIM!
+  </Link>
+</div>
 
       </div>
     </section>

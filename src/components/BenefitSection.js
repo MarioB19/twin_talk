@@ -18,14 +18,14 @@ export default function BenefitSection() {
         />
         
         {/* BOTÓN SOBREPUESTO */}
-        <div className="absolute bottom-8 left-0 right-0 flex justify-center px-4">
-          <Link 
-            href="#signup" 
-            className="inline-block bg-black hover:bg-zinc-800 text-white text-xs font-bold uppercase tracking-wider py-3 px-8 rounded-sm transition-colors shadow-md"
-          >
-            TAM OLARAK İHTİYACIM OLAN ŞEY
-          </Link>
-        </div>
+  <div className="absolute bottom-8 left-0 right-0 flex justify-center px-4">
+  <Link 
+    href="/check" 
+    className="inline-block bg-black hover:bg-zinc-800 text-white text-xs font-bold uppercase tracking-wider py-3 px-8 rounded-sm transition-colors shadow-md"
+  >
+    TAM OLARAK İHTİYACIM OLAN ŞEY
+  </Link>
+</div>
       </div>
 
     </div>

@@ -65,14 +65,14 @@ export default function MeetTheCreatorSection() {
         </div>
 
         {/* --- 5. Botón Negro --- */}
-        <div className="mt-12">
-          <Link
-            href="#signup"
-            className="inline-block bg-black hover:bg-neutral-800 text-white text-xs md:text-sm font-black uppercase tracking-widest py-4 px-10 rounded-sm transition-transform hover:-translate-y-1 shadow-lg"
-          >
-            HADİ YAPALIM!
-          </Link>
-        </div>
+       <div className="mt-12">
+  <Link
+    href="/check"
+    className="inline-block bg-black hover:bg-neutral-800 text-white text-xs md:text-sm font-black uppercase tracking-widest py-4 px-10 rounded-sm transition-transform hover:-translate-y-1 shadow-lg"
+  >
+    HADİ YAPALIM!
+  </Link>
+</div>
 
       </div>
     </section>

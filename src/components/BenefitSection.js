@@ -4,7 +4,7 @@ import Link from "next/link";
 
 export default function BenefitSection() {
   return (
-    <div className="relative w-full max-w-xl mx-auto">
+    <div className="relative w-full max-w-xl py-10 mx-auto">
       
       {/* CONTENEDOR DE LA IMAGEN */}
       <div className="relative w-full">

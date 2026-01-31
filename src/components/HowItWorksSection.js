@@ -27,14 +27,7 @@ export default function HowItWorksSection() {
 
         {/* --- Botón Verde Lima --- */}
         {/* EN: THIS WAS MADE FOR ME */}
-        <div className="mb-12">
-          <Link
-            href="#signup"
-            className="inline-block bg-[#d9f99d] hover:bg-[#bef264] text-black text-[10px] md:text-xs font-black uppercase tracking-[0.2em] py-4 px-8 rounded-sm transition-colors shadow-sm"
-          >
-            BU TAM BANA GÖRE
-          </Link>
-        </div>
+    
 
         {/* --- Imagen de los Pasos --- */}
         <div className="w-full max-w-lg relative mb-8">
